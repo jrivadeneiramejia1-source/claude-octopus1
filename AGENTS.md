@@ -8,11 +8,11 @@ AI coding tools that support agent discovery (e.g., GitHub Copilot coding agent)
 | Agent | Description | Tools |
 |-------|-------------|-------|
 | `backend-architect` | Scalable API design, microservices, distributed systems | Read-only |
-| `code-reviewer` | Code quality, security vulnerabilities, production reliability | Read-only |
+| `code-reviewer` | Code quality, security vulnerabilities, production reliability | Read + execute |
 | `debugger` | Errors, test failures, unexpected behavior | All |
 | `docs-architect` | Technical documentation from codebases | Read + execute |
 | `frontend-developer` | React components, responsive layouts, client-side state | All |
-| `performance-engineer` | Optimization, observability, scalable performance | Read-only |
+| `performance-engineer` | Optimization, observability, scalable performance | Read + execute |
 | `security-auditor` | DevSecOps, OWASP compliance, vulnerability assessment | Read-only |
 | `tdd-orchestrator` | Red-green-refactor discipline, test-driven development | All |
 | `database-architect` | Data modeling, schema design, migration planning | Read-only |

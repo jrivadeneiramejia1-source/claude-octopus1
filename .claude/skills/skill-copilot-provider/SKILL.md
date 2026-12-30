@@ -99,14 +99,14 @@ When Copilot is active in a multi-provider workflow:
 ```
 Providers:
 🔴 Codex CLI - Implementation
-🟡 Antigravity CLI - Security review
+🧭 Antigravity CLI - Security review
 🟢 Copilot CLI - Research perspective
 🔵 Claude - Synthesis
 ```
 
 Indicator legend:
 - 🔴 = Codex CLI
-- 🟡 = Antigravity CLI
+- 🧭 = Antigravity CLI
 - 🟢 = Copilot CLI
 - 🟣 = Perplexity
 - 🔵 = Claude
@@ -148,7 +148,7 @@ When missing: `ℹ Copilot CLI not installed (optional)`
 
 Providers:
 🔴 Codex CLI - Technical implementation analysis
-🟡 Antigravity CLI - Ecosystem research
+🧭 Antigravity CLI - Ecosystem research
 🟢 Copilot CLI - Research perspective
 🔵 Claude - Strategic synthesis
 ```
@@ -161,7 +161,7 @@ Providers:
 
 Providers:
 🔴 Codex CLI - Technical implementation analysis
-🟡 Antigravity CLI - Ecosystem research
+🧭 Antigravity CLI - Ecosystem research
 🔵 Claude - Strategic synthesis
 ```
 

@@ -133,7 +133,7 @@ When context is detected, update the visual banner to show context:
 
 Providers:
 🔴 Codex CLI - Technical implementation analysis
-🟡 Antigravity CLI - Ecosystem and library comparison
+🧭 Antigravity CLI - Ecosystem and library comparison
 🔵 Claude - Strategic synthesis
 ```
 
@@ -144,7 +144,7 @@ Providers:
 
 Providers:
 🔴 Codex CLI - Data analysis and modeling
-🟡 Antigravity CLI - Market and competitive research
+🧭 Antigravity CLI - Market and competitive research
 🔵 Claude - Strategic synthesis
 ```
 

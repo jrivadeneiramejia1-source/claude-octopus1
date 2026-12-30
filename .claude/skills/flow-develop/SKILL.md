@@ -36,8 +36,6 @@ trigger: |
   - Trivial single-file changes
 ---
 
-{{PREAMBLE}}
-
 Load `skills/blocks/engineering-method-selection.md` from the installed plugin
 and apply only the methods relevant to this task. Preserve this entry point's
 execution contract and output format. Read referenced skills as instructions;
@@ -181,7 +179,7 @@ If `OCTO_ALLOWED_PROVIDERS` is set, treat it as the source of truth for which pr
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status} - Code generation and patterns
-🟡 Antigravity CLI: ${agy_status} - Alternative approaches
+🧭 Antigravity CLI: ${agy_status} - Alternative approaches
 🧭 Antigravity CLI: ${agy_status} - Additional external-model challenge
 🔵 Claude: Available ✓ - Integration and quality gates
 
@@ -196,7 +194,7 @@ Provider Availability:
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status} - Structure and framework application
-🟡 Antigravity CLI: ${agy_status} - Content and narrative development
+🧭 Antigravity CLI: ${agy_status} - Content and narrative development
 🧭 Antigravity CLI: ${agy_status} - Additional external-model challenge
 🔵 Claude: Available ✓ - Integration and quality review
 
@@ -275,7 +273,7 @@ If running in Claude Code v2.1.16+, users will see **real-time progress indicato
 
 **Phase 1 - External Provider Execution (Parallel):**
 - 🔴 Generating code and patterns (Codex)...
-- 🟡 Exploring alternative approaches (Antigravity)...
+- 🧭 Exploring alternative approaches (Antigravity)...
 
 **Phase 2 - Synthesis (Sequential):**
 - 🔵 Integrating and applying quality gates...
@@ -396,7 +394,7 @@ Analyze the user's prompt and project to determine context:
 
 Providers:
 🔴 Codex CLI - Code generation and patterns
-🟡 Antigravity CLI - Alternative approaches
+🧭 Antigravity CLI - Alternative approaches
 🔵 Claude - Integration and quality gates
 ```
 
@@ -408,11 +406,9 @@ Providers:
 
 Providers:
 🔴 Codex CLI - Structure and framework application
-🟡 Antigravity CLI - Content and narrative development
+🧭 Antigravity CLI - Content and narrative development
 🔵 Claude - Integration and quality review
 ```
-
-{{VISUAL_INDICATORS}}
 
 ---
 
@@ -436,7 +432,7 @@ Providers:
 The **develop** phase generates multiple implementation approaches using external CLI providers:
 
 1. **🔴 Codex CLI** - Implementation-focused, code generation, technical patterns
-2. **🟡 Antigravity CLI** - Alternative approaches, edge cases, best practices
+2. **🧭 Antigravity CLI** - Alternative approaches, edge cases, best practices
 3. **🔵 Claude (You)** - Integration, refinement, and final implementation
 
 This is the **divergent** phase for solutions - we explore different implementation paths before converging on the best approach.
@@ -480,7 +476,7 @@ Before execution, you'll see:
 
 Providers:
 🔴 Codex CLI - Code generation and patterns
-🟡 Antigravity CLI - Alternative approaches
+🧭 Antigravity CLI - Alternative approaches
 🔵 Claude - Integration and refinement
 ```
 
@@ -709,8 +705,6 @@ The tangle phase automatically runs quality checks via `.claude/hooks/quality-ga
 ./hooks/quality-gate.sh
 ```
 
-{{QUALITY_GATES}}
-
 ---
 
 ## Integration with Other Workflows
@@ -813,7 +807,7 @@ After writing code, ensure:
 
 **External API Usage:**
 - 🔴 Codex CLI uses your OPENAI_API_KEY (costs apply)
-- 🟡 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
+- 🧭 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
 - 🔵 Claude analysis included with Claude Code
 
 Tangle workflows typically cost 0.02-0.10 USD per task depending on complexity and code length.

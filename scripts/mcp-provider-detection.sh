@@ -128,7 +128,7 @@ detect_all_providers() {
     },
     "agy": {
       "status": "$agy_status",
-      "emoji": "🟡"
+      "emoji": "🧭"
     },
     "perplexity": {
       "status": "$perplexity_status",
@@ -153,7 +153,7 @@ get_provider_banner() {
     local claude_status=$(echo "$json_output" | jq -r '.providers.claude.status')
 
     local codex_display="🔴 Codex CLI: "
-    local agy_display="🟡 Antigravity CLI: "
+    local agy_display="🧭 Antigravity CLI: "
     local perplexity_display="🟣 Perplexity: "
     local claude_display="🔵 Claude: "
 

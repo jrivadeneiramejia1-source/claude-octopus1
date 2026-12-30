@@ -38,8 +38,6 @@ trigger: |
   - Built-in commands (/plugin, /help, etc.)
 ---
 
-{{PREAMBLE}}
-
 ## Pre-Delivery: State Check
 
 Before starting delivery:
@@ -131,7 +129,7 @@ If `OCTO_ALLOWED_PROVIDERS` is set, treat it as the source of truth for which pr
 
 Provider Availability:
 🔴 Codex CLI: [Available ✓ / Not installed ✗] - Code quality analysis
-🟡 Antigravity CLI: [Available ✓ / Not installed ✗] - Security and edge cases
+🧭 Antigravity CLI: [Available ✓ / Not installed ✗] - Security and edge cases
 🧭 Antigravity CLI: [Available ✓ / Not installed ✗] - Additional external-model challenge
 🔵 Claude: Available ✓ - Synthesis and recommendations
 
@@ -146,7 +144,7 @@ Provider Availability:
 
 Provider Availability:
 🔴 Codex CLI: [Available ✓ / Not installed ✗] - Structure and logic analysis
-🟡 Antigravity CLI: [Available ✓ / Not installed ✗] - Content quality and completeness
+🧭 Antigravity CLI: [Available ✓ / Not installed ✗] - Content quality and completeness
 🧭 Antigravity CLI: [Available ✓ / Not installed ✗] - Additional external-model challenge
 🔵 Claude: Available ✓ - Synthesis and recommendations
 
@@ -231,7 +229,7 @@ If running in Claude Code v2.1.16+, users will see **real-time progress indicato
 
 **Phase 1 - External Provider Execution (Parallel):**
 - 🔴 Analyzing code quality and patterns (Codex)...
-- 🟡 Validating security and edge cases (Antigravity)...
+- 🧭 Validating security and edge cases (Antigravity)...
 
 **Phase 2 - Synthesis (Sequential):**
 - 🔵 Synthesizing validation results...
@@ -401,7 +399,7 @@ Analyze the user's prompt and project to determine context:
 
 Providers:
 🔴 Codex CLI - Code quality analysis
-🟡 Antigravity CLI - Security and edge cases
+🧭 Antigravity CLI - Security and edge cases
 🔵 Claude - Synthesis and recommendations
 ```
 
@@ -413,11 +411,9 @@ Providers:
 
 Providers:
 🔴 Codex CLI - Structure and logic analysis
-🟡 Antigravity CLI - Content quality and completeness
+🧭 Antigravity CLI - Content quality and completeness
 🔵 Claude - Synthesis and recommendations
 ```
-
-{{VISUAL_INDICATORS}}
 
 ---
 
@@ -441,7 +437,7 @@ Providers:
 The **deliver** phase validates and reviews implementations using external CLI providers:
 
 1. **🔴 Codex CLI** - Code quality, best practices, technical correctness
-2. **🟡 Antigravity CLI** - Security audit, edge cases, user experience
+2. **🧭 Antigravity CLI** - Security audit, edge cases, user experience
 3. **🔵 Claude (You)** - Synthesis and final validation report
 
 This is the **convergent** phase for delivery - we ensure quality before shipping.
@@ -484,7 +480,7 @@ Before execution, you'll see:
 
 Providers:
 🔴 Codex CLI - Code quality and best practices
-🟡 Antigravity CLI - Security and edge cases
+🧭 Antigravity CLI - Security and edge cases
 🔵 Claude - Synthesis and validation report
 ```
 
@@ -801,8 +797,6 @@ Before running conceptual quality gates, detect and run the project's actual lin
 - Report pass/fail results alongside quality gate scores
 - If quality commands are discovered but not in CLAUDE.md, suggest adding them
 
-{{QUALITY_GATES}}
-
 ---
 
 ## Integration with Other Workflows
@@ -841,7 +835,7 @@ Before marking validation complete, ensure:
 
 **External API Usage:**
 - 🔴 Codex CLI uses your OPENAI_API_KEY (costs apply)
-- 🟡 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
+- 🧭 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
 - 🔵 Claude analysis included with Claude Code
 
 Ink workflows typically cost 0.02-0.08 USD per validation depending on codebase size and complexity.

@@ -37,7 +37,7 @@ Before writing to `.claude/`, `~/.claude-octopus/`, `~/.claude/`, or any user-ow
 - The plugin (committed, shipped to all users)
 - The user's home (`~/.claude/`) — persists across projects
 - The project workspace (`.claude/`) — per-project
-- `~/.claude/scratchpad/<session-id>/` — ephemeral working files
+- the scratchpad directory Claude Code names at session start — ephemeral working files
 
 A user-facing command that writes to an unexpected scope (e.g. a "mode switch" that writes to project `.claude/`) needs to say *which* scope in its intent sentence.
 

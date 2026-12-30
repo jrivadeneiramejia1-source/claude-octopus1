@@ -36,8 +36,6 @@ trigger: |
   - Built-in commands (/plugin, /help, etc.)
 ---
 
-{{PREAMBLE}}
-
 Load `skills/blocks/engineering-method-selection.md` from the installed plugin
 and apply only the methods relevant to this task. Preserve this entry point's
 execution contract and output format. Read referenced skills as instructions;
@@ -306,7 +304,7 @@ If running in Claude Code v2.1.16+, users will see **real-time progress indicato
 
 **Phase 1 - External Provider Execution (Parallel):**
 - 🔴 Analyzing technical requirements (Codex)...
-- 🟡 Clarifying user needs and context (Antigravity)...
+- 🧭 Clarifying user needs and context (Antigravity)...
 
 **Phase 2 - Synthesis (Sequential):**
 - 🔵 Building consensus on problem definition...
@@ -406,7 +404,7 @@ Read the synthesis file and present:
 The **define** phase clarifies and scopes problems using external CLI providers:
 
 1. **🔴 Codex CLI** - Technical requirements analysis, edge cases, constraints
-2. **🟡 Antigravity CLI** - User needs, business requirements, context understanding
+2. **🧭 Antigravity CLI** - User needs, business requirements, context understanding
 3. **🧭 Antigravity CLI** - Additional external-model challenge
 4. **🔵 Claude (You)** - Problem synthesis and requirement definition
 
@@ -743,7 +741,7 @@ Before completing grasp workflow, ensure:
 
 **External API Usage:**
 - 🔴 Codex CLI uses your OPENAI_API_KEY (costs apply)
-- 🟡 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
+- 🧭 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
 - 🧭 Antigravity CLI uses your Antigravity account/model configuration (costs may apply)
 - 🔵 Claude analysis included with Claude Code
 

@@ -1,6 +1,6 @@
 ---
 name: flow-discover
-description: "Multi-AI research using available external providers (Double Diamond Discover phase)"
+description: "Multi-AI research using available external providers (Double Diamond Discover phase). Priority triggers: octo research, octo discover, co-research, co-discover. DO NOT use for simple file searches (use Read/Grep), questions Claude can answer directly, debugging (use skill-debug), or decision support."
 disable-model-invocation: true
 ---
 
@@ -9,8 +9,6 @@ disable-model-invocation: true
 > Use the active Codex shell and subagent tools. Do not claim a provider, model, or host subagent is available until the current session exposes it.
 > For host tool equivalents, see `skills/blocks/codex-host-adapter.md`.
 
-
-{{PREAMBLE}}
 
 ## Compaction-Resistant Contract
 
@@ -102,13 +100,13 @@ Analyze the user's prompt and project to determine context:
 
 ### STEP 2: Display Visual Indicators (MANDATORY - BLOCKING)
 
-**MANDATORY: You MUST use the native shell command tool to run this provider check BEFORE displaying the banner. Do NOT skip it. Do NOT assume availability.**
+Run this provider check with the native shell command tool before displaying the banner, so the banner shows real availability:
 
 ```bash
 bash "${HOME}/.claude-octopus/plugin/scripts/helpers/check-providers.sh"
 ```
 
-**Use the ACTUAL results below. PROHIBITED: Showing only "🔵 Claude: Available ✓" without listing all providers.**
+Build the banner from those results and list every provider, not only Claude.
 
 If `OCTO_ALLOWED_PROVIDERS` is set, treat it as the source of truth for which providers may participate. Providers filtered out by that allowlist are intentionally reported as unavailable; do not invoke or recommend them in the workflow.
 
@@ -122,7 +120,7 @@ If `OCTO_ALLOWED_PROVIDERS` is set, treat it as the source of truth for which pr
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status}
-🟡 Antigravity CLI: ${agy_status}
+🧭 Antigravity CLI: ${agy_status}
 🧭 Antigravity CLI: ${agy_status}
 🟣 Perplexity: ${perplexity_status}
 🔵 Claude: Available ✓ (Strategic synthesis)
@@ -138,7 +136,7 @@ Provider Availability:
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status}
-🟡 Antigravity CLI: ${agy_status}
+🧭 Antigravity CLI: ${agy_status}
 🧭 Antigravity CLI: ${agy_status}
 🟣 Perplexity: ${perplexity_status}
 🔵 Claude: Available ✓ (Strategic synthesis)
@@ -230,7 +228,7 @@ Use `probe-${RUN_TIMESTAMP}-${RUN_NONCE}-<index>` for every probe task ID. Do no
 
 **Launch each perspective as a background Agent subagent.** Each agent calls `orchestrate.sh probe-single` which handles persona application, credential isolation, result file writing, and durable evidence-run recording. Pass the nonce-bearing `$RUN_ID` to every child and include `$RUN_NONCE` in every task ID so parallel runs cannot share result filenames.
 
-**CRITICAL: You MUST use the host subagent tool with `background execution: true` for each perspective.** Launch providers strictly in the runtime FLEET_OUTPUT sequence.
+Use the host subagent tool with `background execution: true` for each perspective. Launch providers strictly in the runtime FLEET_OUTPUT sequence.
 
 For each perspective in the fleet, launch:
 
@@ -411,7 +409,7 @@ task_status=$("${HOME}/.claude-octopus/plugin/scripts/orchestrate.sh" get-task-s
 
 Providers:
 🔴 Codex CLI - Technical implementation analysis
-🟡 Antigravity CLI - Ecosystem and library comparison
+🧭 Antigravity CLI - Ecosystem and library comparison
 🔵 Claude - Strategic synthesis
 ```
 
@@ -423,11 +421,9 @@ Providers:
 
 Providers:
 🔴 Codex CLI - Data analysis and frameworks
-🟡 Antigravity CLI - Market and competitive research
+🧭 Antigravity CLI - Market and competitive research
 🔵 Claude - Strategic synthesis
 ```
-
-{{VISUAL_INDICATORS}}
 
 
 **Part of Double Diamond: DISCOVER** (divergent thinking)
@@ -450,7 +446,7 @@ Providers:
 The **discover** phase executes multi-perspective research using external CLI providers:
 
 1. **🔴 Codex CLI** - Technical implementation analysis, code patterns, framework specifics
-2. **🟡 Antigravity CLI** - Broad ecosystem research, community insights, alternative approaches
+2. **🧭 Antigravity CLI** - Broad ecosystem research, community insights, alternative approaches
 3. **🟣 Perplexity** - Live web search with citations (when PERPLEXITY_API_KEY is set)
 4. **🔵 Claude (You)** - Strategic synthesis and recommendation
 
@@ -489,7 +485,7 @@ Before execution, you'll see:
 
 Providers:
 🔴 Codex CLI - Technical analysis
-🟡 Antigravity CLI - Ecosystem research
+🧭 Antigravity CLI - Ecosystem research
 🟣 Perplexity - Live web search (if configured)
 🔵 Claude - Strategic synthesis
 ```
@@ -745,7 +741,7 @@ Before completing probe workflow, ensure:
 
 **External API Usage:**
 - 🔴 Codex CLI uses your OPENAI_API_KEY (costs apply)
-- 🟡 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
+- 🧭 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
 - 🟣 Perplexity uses your PERPLEXITY_API_KEY (costs apply, optional)
 - 🔵 Claude analysis included with Claude Code
 

@@ -49,7 +49,7 @@ trigger: |
 
 Participants:
 🔴 Codex CLI - Technical implementation perspective
-🟡 Antigravity CLI - Ecosystem and strategic perspective
+🧭 Antigravity CLI - Ecosystem and strategic perspective
 🟠 Sonnet 5 - Pragmatic implementer perspective
 🐙 Claude (Opus) - Moderator and synthesis
 🟢 Copilot CLI - GitHub-native perspective (if available)
@@ -58,7 +58,7 @@ Participants:
 
 **Core participants are selected from available providers.** Codex (🔴), Antigravity (🧭), Sonnet (🟠), Claude/Opus (🐙), and other detected providers can participate based on routing and availability.
 
-**This is NOT optional.** Users need to see which AI providers are active. External API calls (🔴 🟡) use provider API keys. Sonnet (🟠), Copilot (🟢), and Qwen (🟤) are included with existing subscriptions.
+**This is NOT optional.** Users need to see which AI providers are active. External API calls (🔴 🧭) use provider API keys. Sonnet (🟠), Copilot (🟢), and Qwen (🟤) are included with existing subscriptions.
 
 ---
 
@@ -297,7 +297,7 @@ Then display the banner with real provider status:
 
 Provider Availability:
 🔴 Codex CLI: [Available ✓ / Not installed ✗]
-🟡 Antigravity CLI: [Available ✓ / Not installed ✗]
+🧭 Antigravity CLI: [Available ✓ / Not installed ✗]
 🧭 Antigravity CLI: [Available ✓ / Not installed ✗]
 🤖 Grok CLI (xAI): [Available ✓ / Not installed ✗]
 🟠 Sonnet 5: Available ✓ (via Agent tool — no extra cost)

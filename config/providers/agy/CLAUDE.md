@@ -33,7 +33,7 @@ agy --sandbox --print-timeout "${OCTOPUS_AGY_PRINT_TIMEOUT:-5m0s}" --model "$OCT
 
 Octopus dispatches through `scripts/helpers/agy-exec.sh`, which is the command
 returned for `agy|agy-research|antigravity` by `scripts/lib/dispatch.sh`.
-`agy-exec.sh` reads `OCTOPUS_AGY_MODEL` (default `Claude Sonnet 4.6 (Thinking)`)
+`agy-exec.sh` reads `OCTOPUS_AGY_MODEL` (default `default`: no `--model` is passed)
 and `OCTOPUS_AGY_PRINT_TIMEOUT` (default `5m0s`). Antigravity display model
 names with spaces are passed as a single argv element.
 

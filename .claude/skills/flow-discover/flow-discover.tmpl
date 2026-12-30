@@ -1,17 +1,12 @@
 ---
 name: flow-discover
+disable-model-invocation: true
 aliases:
   - discover
   - discover-workflow
   - probe
   - probe-workflow
-description: Multi-AI research using available external providers (Double Diamond Discover phase)
-  - Questions about best practices, patterns, or ecosystem research
-
-  PRIORITY TRIGGERS (always invoke): "octo research", "octo discover", "co-research", "co-discover"
-
-  DO NOT use for: simple file searches (use Read/Grep), questions Claude can answer directly,
-  debugging issues (use skill-debug), or "what are my options" for decision support.
+description: "Multi-AI research using available external providers (Double Diamond Discover phase). Priority triggers: octo research, octo discover, co-research, co-discover. DO NOT use for simple file searches (use Read/Grep), questions Claude can answer directly, debugging (use skill-debug), or decision support."
 
 # Claude Code v2.1.12+ Integration
 agent: Explore
@@ -153,7 +148,7 @@ Analyze the user's prompt and project to determine context:
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status}
-🟡 Antigravity CLI: ${agy_status}
+🧭 Antigravity CLI: ${agy_status}
 🧭 Antigravity CLI: ${agy_status}
 🟣 Perplexity: ${perplexity_status}
 🔵 Claude: Available ✓ (Strategic synthesis)
@@ -169,7 +164,7 @@ Provider Availability:
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status}
-🟡 Antigravity CLI: ${agy_status}
+🧭 Antigravity CLI: ${agy_status}
 🧭 Antigravity CLI: ${agy_status}
 🟣 Perplexity: ${perplexity_status}
 🔵 Claude: Available ✓ (Strategic synthesis)
@@ -450,7 +445,7 @@ task_status=$("${HOME}/.claude-octopus/plugin/scripts/orchestrate.sh" get-task-s
 
 Providers:
 🔴 Codex CLI - Technical implementation analysis
-🟡 Antigravity CLI - Ecosystem and library comparison
+🧭 Antigravity CLI - Ecosystem and library comparison
 🔵 Claude - Strategic synthesis
 ```
 
@@ -462,7 +457,7 @@ Providers:
 
 Providers:
 🔴 Codex CLI - Data analysis and frameworks
-🟡 Antigravity CLI - Market and competitive research
+🧭 Antigravity CLI - Market and competitive research
 🔵 Claude - Strategic synthesis
 ```
 
@@ -490,7 +485,7 @@ Providers:
 The **discover** phase executes multi-perspective research using external CLI providers:
 
 1. **🔴 Codex CLI** - Technical implementation analysis, code patterns, framework specifics
-2. **🟡 Antigravity CLI** - Broad ecosystem research, community insights, alternative approaches
+2. **🧭 Antigravity CLI** - Broad ecosystem research, community insights, alternative approaches
 3. **🟣 Perplexity** - Live web search with citations (when PERPLEXITY_API_KEY is set)
 4. **🔵 Claude (You)** - Strategic synthesis and recommendation
 
@@ -531,7 +526,7 @@ Before execution, you'll see:
 
 Providers:
 🔴 Codex CLI - Technical analysis
-🟡 Antigravity CLI - Ecosystem research
+🧭 Antigravity CLI - Ecosystem research
 🟣 Perplexity - Live web search (if configured)
 🔵 Claude - Strategic synthesis
 ```
@@ -793,7 +788,7 @@ Before completing probe workflow, ensure:
 
 **External API Usage:**
 - 🔴 Codex CLI uses your OPENAI_API_KEY (costs apply)
-- 🟡 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
+- 🧭 Antigravity CLI uses your AGY_AUTH_TOKEN (costs apply)
 - 🟣 Perplexity uses your PERPLEXITY_API_KEY (costs apply, optional)
 - 🔵 Claude analysis included with Claude Code
 

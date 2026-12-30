@@ -143,7 +143,7 @@ Pipeline:
 
 Providers:
 🔴 Codex CLI: [Available ✓ / Not installed ✗] — Implementation critique
-🟡 Antigravity CLI: [Available ✓ / Not installed ✗] — Ecosystem critique
+🧭 Antigravity CLI: [Available ✓ / Not installed ✗] — Ecosystem critique
 🧭 Antigravity CLI: [Available ✓ / Not installed ✗] — Additional external-model challenge
 🔵 Claude (Sonnet): Available ✓ — Design + independent critique
 

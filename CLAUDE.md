@@ -4,9 +4,9 @@
 > For deployed plugins, visual indicator instructions are embedded in each skill file
 > (flow-discover.md, flow-define.md, flow-develop.md, flow-deliver.md, skill-debate.md).
 
-## Visual Indicators (MANDATORY)
+## Visual Indicators
 
-When executing Claude Octopus workflows, you MUST display visual indicators so users know which AI providers are active and what costs they're incurring.
+When executing Claude Octopus workflows, display visual indicators so users know which AI providers are active and what costs they're incurring.
 
 ### Indicator Reference
 
@@ -149,13 +149,13 @@ on stderr, and readiness output must never contain credential values.
 
 ---
 
-## File Creation Policy (CRITICAL)
+## File Creation Policy
 
-**NEVER create temporary, progress, or working files in the plugin directory.**
+Never create temporary, progress, or working files in the plugin directory; it holds only the permanent codebase.
 
 ### Prohibited File Patterns
 
-The following file types MUST NEVER be created in the plugin directory:
+Never create these file types in the plugin directory:
 - `PHASE*_PROGRESS.md` - Phase progress tracking
 - `PHASE*_COMPLETE.md` - Phase completion markers
 - `*_PROGRESS.md` - Any progress tracking files
@@ -167,17 +167,7 @@ The following file types MUST NEVER be created in the plugin directory:
 
 ### Where to Create Working Files
 
-**Use the scratchpad directory for ALL temporary/working files:**
-
-```bash
-# Scratchpad directory (auto-managed by Claude Code)
-~/.claude/scratchpad/[session-id]/
-
-# Example paths
-~/.claude/scratchpad/abc123/phase1-progress.md
-~/.claude/scratchpad/abc123/implementation-notes.md
-~/.claude/scratchpad/abc123/todo-list.md
-```
+Use the scratchpad directory that Claude Code names at the start of the session for all temporary and working files.
 
 ### Plugin Directory: Permanent Files Only
 
@@ -200,11 +190,7 @@ If you need to track progress or create working files:
 echo "Progress: 50%" > PHASE1_PROGRESS.md
 ```
 
-**Example - CORRECT:**
-```bash
-# ✅ Always do this
-echo "Progress: 50%" > ~/.claude/scratchpad/$(cat ~/.claude/session-id)/phase1-progress.md
-```
+**Example - CORRECT:** write `phase1-progress.md` in that scratchpad directory.
 
 ---
 
@@ -212,11 +198,11 @@ echo "Progress: 50%" > ~/.claude/scratchpad/$(cat ~/.claude/session-id)/phase1-p
 
 | Command/Trigger | Workflow | Indicators |
 |-----------------|----------|------------|
-| `octo research X` | Discover | 🐙 🔍 🔴 🟡 🔵 |
-| `octo define X` | Define | 🐙 🎯 🔴 🟡 🔵 |
-| `octo build X` | Develop | 🐙 🛠️ 🔴 🟡 🔵 |
-| `octo review X` | Deliver | 🐙 ✅ 🔴 🟡 🔵 |
-| `octo debate X` | Debate | 🐙 🔴 🟡 🔵 |
+| `octo research X` | Discover | 🐙 🔍 🔴 🧭 🔵 |
+| `octo define X` | Define | 🐙 🎯 🔴 🧭 🔵 |
+| `octo build X` | Develop | 🐙 🛠️ 🔴 🧭 🔵 |
+| `octo review X` | Deliver | 🐙 ✅ 🔴 🧭 🔵 |
+| `octo debate X` | Debate | 🐙 🔴 🧭 🔵 |
 | `/octo:embrace X` | All 4 phases | 🐙 (all phase emojis) |
 
 ---
@@ -305,7 +291,7 @@ Claude Code's auto memory (`~/.claude/projects/.../memory/MEMORY.md`) persists a
 - **Provider availability** (which CLIs are installed, auth methods configured)
 - **Frequently used commands** (e.g., user prefers `/octo:quick` over full embrace)
 - **Past project contexts** (tech stack, coding conventions, deployment targets)
-- **Model preferences** (whether user prefers Opus 4.6 for premium tasks)
+- **Model preferences** (which model the user prefers for premium tasks)
 
 This enables faster workflow startup by skipping provider detection and preference questions in subsequent sessions.
 

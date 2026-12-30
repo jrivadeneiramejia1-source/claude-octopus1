@@ -32,7 +32,7 @@ disable-model-invocation: true
 
 Participants:
 🔴 Codex CLI - Technical implementation perspective
-🟡 Antigravity CLI - Ecosystem and strategic perspective
+🧭 Antigravity CLI - Ecosystem and strategic perspective
 🟠 Sonnet 5 - Pragmatic implementer perspective if host subagents are available
 🐙 current host model - Moderator and synthesis
 🟢 Copilot CLI - GitHub-native perspective (if available)
@@ -41,7 +41,7 @@ Participants:
 
 **Core participants are selected from available providers.** Codex (🔴), Antigravity (🧭), Sonnet (🟠), current host model (🐙), and other detected providers can participate based on routing and availability.
 
-**This is NOT optional.** Users need to see which AI providers are active. External API calls (🔴 🟡) use provider API keys. Sonnet (🟠), Copilot (🟢), and Qwen (🟤) are included with existing subscriptions.
+**This is NOT optional.** Users need to see which AI providers are active. External API calls (🔴 🧭) use provider API keys. Sonnet (🟠), Copilot (🟢), and Qwen (🟤) are included with existing subscriptions.
 
 
 ## CRITICAL: External CLI Syntax (v0.101.0+)
@@ -273,7 +273,7 @@ Then display the banner with real provider status:
 
 Provider Availability:
 🔴 Codex CLI: [Available ✓ / Not installed ✗]
-🟡 Antigravity CLI: [Available ✓ / Not installed ✗]
+🧭 Antigravity CLI: [Available ✓ / Not installed ✗]
 🧭 Antigravity CLI: [Available ✓ / Not installed ✗]
 🤖 Grok CLI (xAI): [Available ✓ / Not installed ✗]
 🟠 Sonnet 5: available only when this Codex session exposes a compatible host subagent tool

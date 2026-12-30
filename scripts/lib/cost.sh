@@ -306,7 +306,7 @@ show_cost_estimate() {
 
     echo -e "  ${BOLD}Estimated Costs:${NC}"
     echo -e "    ${RED}🔴${NC} Codex:  ${codex_label}"
-    echo -e "    ${YELLOW}🟡${NC} Antigravity: ${agy_label}"
+    echo -e "    ${YELLOW}🧭${NC} Antigravity: ${agy_label}"
     echo -e "    ${BLUE}🔵${NC} Claude: ${claude_label}"
 
     if [[ "$USER_FAST_MODE" == "true" ]] && [[ "$SUPPORTS_FAST_OPUS" == "true" ]]; then
@@ -373,7 +373,7 @@ display_workflow_cost_estimate() {
     echo ""
     echo -e "${BOLD}Estimated Costs:${NC}"
     echo -e "  ${RED}🔴 Codex${NC}  (~${num_codex_calls} requests): ${codex_status}"
-    echo -e "  ${YELLOW}🟡 Antigravity${NC} (~${num_agy_calls} requests): ${agy_status}"
+    echo -e "  ${YELLOW}🧭 Antigravity${NC} (~${num_agy_calls} requests): ${agy_status}"
     # Resolve the actual Claude model after pins, role/phase routing, capability
     # fallback, and Fable guards. Agent-type labels alone are insufficient:
     # claude-opus may resolve to a legacy Opus, while Fable is a distinct 2x tier.

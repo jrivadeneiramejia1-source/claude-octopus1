@@ -127,7 +127,7 @@ Current state:
 - [What's in progress]
 - [What's next]
 
-Co-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>"
+Co-Authored-By: Claude <noreply@anthropic.com>"
 ```
 
 **Option B: Task-based checkpoint (preferred for tracking)**

@@ -461,8 +461,6 @@ Auto-selects based on task complexity.
 
 ## Decision Tree
 
-See [agent-decision-tree.md](agent-decision-tree.md) for visual flowcharts.
-
 **Quick version:**
 ```
 What phase are you in?
@@ -477,12 +475,10 @@ What phase are you in?
 ## Quick Links
 
 - **README:** [../README.md](../README.md)
-- **Decision Tree:** [agent-decision-tree.md](agent-decision-tree.md)
-- **Monthly Review:** [monthly-agent-review.md](monthly-agent-review.md)
 - **Personas:** [../agents/personas/](../agents/personas/)
 
 ---
 
 <p align="center">
-  🐙 <em>"39 tentacles, one purpose: your code, done right."</em> 🐙
+  🐙 <em>"31 tentacles, one purpose: your code, done right."</em> 🐙
 </p>

@@ -93,7 +93,7 @@ provider_status="$(bash "${HOME}/.claude-octopus/plugin/scripts/helpers/check-pr
 
 Provider Availability:
 🔴 Codex CLI: ${codex_status}
-🟡 Antigravity CLI: ${agy_status}
+🧭 Antigravity CLI: ${agy_status}
 🧭 Antigravity CLI: ${agy_status}
 🔵 Claude: Available ✓ (Strategic synthesis)
 
